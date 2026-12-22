@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 54 L22 22 L30 34 L40 14 L60 54 Z"/>
+    <path d="M14 54 L24 38 L30 46 L40 28 L52 54" opacity=".55"/>
+  </g>
+  <path d="M10 60 Q22 52 30 56 T50 48 T60 40" fill="none" stroke="#F26B21" stroke-width="2.4" stroke-dasharray="3 3.2" stroke-linecap="round"/>
+  <circle cx="40" cy="14" r="3" fill="#F26B21"/>
+  <text x="74" y="36" font-family="'Big Shoulders Display', Impact, 'Arial Narrow', sans-serif" font-size="30" font-weight="800" letter-spacing="1" textLength="180" lengthAdjust="spacingAndGlyphs" fill="currentColor">HIMALAYAN TRAILS</text>
+  <text x="75" y="54" font-family="Barlow, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="3.4" textLength="176" lengthAdjust="spacingAndGlyphs" fill="#F26B21">TREKKING CO. · YUKSOM, SIKKIM</text>
+</svg>
